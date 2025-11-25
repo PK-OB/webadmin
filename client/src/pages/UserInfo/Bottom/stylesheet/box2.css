@@ -1,0 +1,353 @@
+/* 컨테이너/헤더 */
+.bb2 {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  height: 100%;
+}
+
+.bb2-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.bb2-title {
+  font-size: 1.0vw;
+  font-weight: 700;
+  color: #54856C;
+}
+
+.bb2-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.bb2-btn {
+  height: 1.5vw;
+  padding: 0 12px;
+  border-radius: 10px;
+  background: #FFFFFF;
+  border: 1px solid #BFC7C3;
+  color: #8C9B95;
+  font-size: 0.6vw;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.bb2-btn.is-active {
+  background: #54856C;
+  color: #FFFFFF;
+  border-color: #54856C;
+}
+
+/* ───────────── 상단: 한 카드처럼 ───────────── */
+.bb2-top-card {
+  background: #FFFFFF;
+  border: 1px solid #E0E5E3;
+  border-radius: 12px;
+  padding: 16px;
+  display: grid;
+  grid-template-columns: 30% 1fr;
+  gap: 24px;
+}
+
+.bb2-top-left,
+.bb2-top-right {
+  display: flex;
+  flex-direction: column;
+}
+
+.bb2-card-title {
+  font-size: 0.7vw;
+  font-weight: 700;
+  color: #54856C;
+  margin-bottom: 15px;
+}
+
+/* 도넛 */
+.bb2-donut-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bb2-donut-graph {
+  width: 7.4vw;
+  height: 7.4vw;
+  border-radius: 50%;
+  position: relative;
+  background: #E9EDEB;
+  box-shadow: inset 0 0 0 10px rgba(84, 133, 108, 0.08);
+}
+
+.bb2-donut-hole {
+  position: absolute;
+  /* inset: 20px; */
+  inset: 13%;
+  border-radius: 50%;
+  background: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.bb2-donut-value {
+  font-size: 1.1vw;
+  font-weight: 800;
+  color: #6A8F81;
+}
+
+.bb2-donut-caption{
+  margin-top: 4px;
+  font-size: 0.55vw;
+  color: #8C9B95;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  width: 100%;
+}
+
+
+/* 순위 바 */
+.bb2-rank-title{
+  margin-top:28px;
+}
+
+.bb2-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 6px;
+}
+
+.bb2-bar-row {
+  display: grid;
+  grid-template-columns: 1fr 6fr 6%;
+  align-items: center;
+  gap: 10px;
+}
+
+.bb2-bar-label {
+  font-size: 0.65vw;
+  color: #54856C;
+  font-weight: 700;
+}
+.bb2-rank-order{
+  color:#B7C4BF; font-weight:600;
+}
+
+.bb2-rank-name{
+  color:#54856C; font-weight:700; margin-left:1px;
+}
+
+.bb2-bar-track {
+  height: 0.5vw;
+  background: #E9EDEB;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.bb2-bar-fill{ height:100%; border-radius:999px; background:#6A8F81; }
+.bb2-bar-fill.i0{ background:#3F6F5D; }  /* 1위 - 가장 진하게 */
+.bb2-bar-fill.i1{ background:#5D8B78; }  /* 2위 */
+.bb2-bar-fill.i2{ background:#8FB2A3; }  /* 3위 */
+.bb2-bar-fill.i3{ background:#C9D9D3; }  /* 4위 - 가장 연하게 */
+
+.bb2-bar-value {
+  text-align: right;
+  font-size: 13px;
+  font-weight: 700;
+  color: #6A8F81;
+}
+
+/* ───────────── 하단: 시간대 + 소리 ───────────── */
+.bb2-bottom-card {
+  background: #FFFFFF;
+  border: 1px solid #E0E5E3;
+  border-radius: 12px;
+  padding: 16px;
+  display: grid;
+  grid-template-columns: 1fr 40%;
+  gap: 24px;
+}
+
+.bb2-strong {
+  font-weight: 800;
+  color: #54856C;
+}
+
+/* 시간대 막대 */
+.bb2-hourly {
+  display: flex;
+  flex-direction: column;
+}
+
+.bb2-hourly-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.bb2-hour-row {
+  display: grid;
+  grid-template-columns: 16% 1fr 10%;
+  align-items: center;
+  gap: 10px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  text-align: left;
+  cursor: pointer;
+}
+
+.bb2-hour-row .bb2-hour-slot {
+  font-size: 0.65vw;
+  color: #8C9B95;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bb2-hour-chip {
+  font-size: 0.55vw;
+  color: #54856C;
+  background: #E9EDEB;
+  border-radius: 12px;
+  padding: 2px 8px;
+  font-weight: 700;
+}
+
+.bb2-hour-track {
+  height: 0.6vw;
+  background: #EEF2F0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.bb2-hour-fill {
+  height: 100%;
+  background: #54856C;
+}
+
+.bb2-hour-value {
+  font-size: 0.65vw;
+  font-weight: 700;
+  color: #6A8F81;
+  text-align: left;
+}
+
+/* 활성/호버 효과 */
+.bb2-hour-row:hover .bb2-hour-fill {
+  filter: brightness(0.95);
+}
+
+.bb2-hour-row.is-active .bb2-hour-fill {
+  background: #2F6B56;
+}
+
+.bb2-hour-row.is-active .bb2-hour-slot {
+  color: #2F6B56;
+}
+
+/* 소리 도넛 + 범례 */
+.bb2-sound {
+  display: flex;
+  flex-direction: column;
+}
+
+.bb2-sub {
+  color: #8C9B95;
+  font-weight: 700;
+  margin-left: 4px;
+}
+
+.bb2-sound-wrap {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.bb2-sound-donut {
+  width: 6.5vw;
+  height: 6.5vw;
+  border-radius: 50%;
+  position: relative;
+  background: #E9EDEB;
+}
+
+.bb2-sound-hole {
+  position: absolute;
+  inset: 15%;
+  border-radius: 50%;
+  background: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.bb2-sound-total {
+  font-size: 1.0vw;
+  font-weight: 800;
+  color: #6A8F81;
+}
+
+.bb2-sound-caption {
+  font-size: 0.55vw;
+  color: #8C9B95;
+}
+
+.bb2-legend {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+
+.bb2-legend-item {
+  display: grid;
+  grid-template-columns: 14% 1fr auto;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.65vw;
+  color: #6B867B;
+}
+
+.bb2-legend-dot {
+  width: 0.5vw;
+  height: 0.5vw;
+  border-radius: 50%;
+  background: #6A8F81;
+}
+
+.bb2-legend-item.i1 .bb2-legend-dot {
+  background: #B9C7C2;
+}
+
+.bb2-legend-item.i2 .bb2-legend-dot {
+  background: #9FB3AC;
+}
+
+.bb2-legend-item.i3 .bb2-legend-dot {
+  background: #CFDAD6;
+}
+
+/* 푸터 */
+.bb2-footnote {
+  font-size: 0.55vw;
+  color: #8C9B95;
+  text-align: right;
+}
+
+/* 반응형 */
+@media (max-width: 1200px) {
+  .bb2-top-card {
+    grid-template-columns: 1fr;
+  }
+  .bb2-bottom-card {
+    grid-template-columns: 1fr;
+  }
+}

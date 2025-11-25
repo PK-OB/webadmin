@@ -1,0 +1,34 @@
+.detail-animal-chart-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px auto;
+}
+
+/* 기본값: placeholder용 — 작게 */
+.detail-animal-chart-div {
+  width: 300px;    /* 여기만 바꾸면 차트 크기가 바뀜 */
+  height: 300px;
+  background: #fff;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;  /* 캔버스 절대배치 대비 */
+  box-sizing: content-box;
+}
+
+/* 데이터 있을 때는 크기 키우기 */
+.detail-animal-chart-div.is-data {
+  width: 300px;
+  height: 300px;
+}
+
+/* 캔버스가 컨테이너를 꽉 채우도록 강제 */
+.detail-animal-chart-div canvas {
+  width: 100% !important;
+  height: 100% !important;
+  display: block;
+  max-width: none !important;
+  max-height: none !important;
+}

@@ -1,0 +1,129 @@
+:root{
+  --ink:#54856C;
+  --ink-weak:#8C9B95;
+  --chip:#E9EDEB;
+  --stroke:#E0E5E3;
+}
+
+.tbr{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  color:var(--ink);
+}
+
+.tbr-head{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.tbr-title{
+  margin:0;
+  font-size: 1.0vw;
+  font-weight:700;
+  color:var(--ink);
+}
+.tbr-pill{
+  border:1px solid var(--ink);
+  background:#fff;
+  color:var(--ink);
+  border-radius:999px;
+  padding:6px 12px;
+  font-size: 0.6vw;
+  font-weight:800;
+  cursor:pointer;
+}
+
+/* 탭 */
+.tbr-tabs{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.tbr-tab{
+  border:none;
+  background:transparent;
+  font-size: 0.7vw;
+  font-weight:700;
+  color:#b7c4bf;
+  padding:0;
+  cursor:pointer;
+  position:relative;
+}
+.tbr-tab.is-active{
+  color:var(--ink);
+}
+.tbr-tab + .tbr-tab{
+  margin-left:18px;
+}
+.tbr-tab + .tbr-tab::before{
+  content:'';
+  position:absolute;
+  left:-12px; top:50%;
+  width:2px; height:18px;
+  transform:translateY(-50%);
+  background:#d4ded9; border-radius:1px;
+}
+
+/* 주소 */
+.tbr-addr{
+  display:flex; flex-direction:column; gap:2px;
+}
+.tbr-addr1{ 
+  /* font-size:18px; */
+  font-size: 0.8vw;
+  font-weight:800;
+  color:var(--ink); 
+}
+.tbr-addr2{
+  font-size: 0.7vw;
+  font-weight:700;
+  color:var(--ink-weak);
+}
+
+/* 지도 */
+.tbr-map-wrap{ width:100%; }
+.tbr-map{
+  width:100%;
+  height: 6vw;
+  /* height:180px; */
+  border-radius:10px;
+  border:1px dashed var(--stroke);
+  background-size:cover;
+  background-position:center;
+}
+
+/* 확대해서 보기 버튼 */
+.tbr-link{
+  border:none; background:transparent;
+  color:#6b867b; font-weight:800;
+  font-size: 0.6vw;
+  cursor:pointer;
+}
+
+/* 반응형 (좁은 화면) */
+@media (max-width: 1200px) {
+  .tbr-title {
+    font-size: 1.9vw;
+  }
+
+  .tbr-tab {
+    font-size: 1.6vw;
+  }
+
+  .tbr-addr1 {
+    font-size: 1.4vw;
+  }
+
+  .tbr-addr2 {
+    font-size: 1.2vw;
+  }
+
+  .tbr-map {
+    height: 14vw;
+  }
+
+  .tbr-link {
+    font-size: 1.2vw;
+  }
+}

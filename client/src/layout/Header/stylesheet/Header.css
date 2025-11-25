@@ -1,0 +1,77 @@
+/* 컨테이너의 역할을 명확히 */
+.header-container {
+  display: flex;
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  background-color: #54856c;
+  gap: 1rem;
+}
+
+.header-w-full {
+  width: 100%;
+}
+
+.header-logo-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 2rem;
+  color: white;
+  font-weight: bold;
+  height: 3.5rem;
+  margin: 5px;
+}
+
+.header-logo {
+  padding: 5px 15px 0px;
+  display: flex;
+  color: inherit;
+  text-decoration: none;
+  white-space: nowrap;
+  margin-bottom: 7px;
+  gap: 15px;
+}
+
+.header-logo:visited {
+  color: inherit; /*방문한 링크 색상 유지*/
+}
+
+/* 모바일 메뉴 버튼 */
+.header-menu-button {
+  display: flex;
+  cursor: pointer;
+  font-size: 1.5rem;
+  color: white;
+  background: none;
+  border: none;
+  /* margin-right: 20px; */
+}
+
+.menu-toggle {
+  position: relative;
+  display: flex;
+  /* float: right; */
+}
+
+/* 화면 크기 640px이상일 때 숨김 */
+@media (min-width: 640px) {
+  .header-small-menu {
+    display: none;
+  }
+}
+
+/* 큰 화면에서는  flex로 배치*/
+@media (min-width: 1280px) {
+  .header-large-menu {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+  }
+}
+
+.large-header {
+  display: block;
+  width: 100%;
+  /* border: 1px solid saddlebrown; */
+}

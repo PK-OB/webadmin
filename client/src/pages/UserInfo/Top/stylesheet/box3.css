@@ -1,0 +1,92 @@
+:root{
+  --ink:#54856C;
+  --ink-weak:#8C9B95;
+  --row:#f2f6f4;
+  --stroke:#E0E5E3;
+}
+
+.tb3{
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+  color:var(--ink);
+}
+.tb3-title{
+  margin:0;
+  font-size: 1.0vw;
+  font-weight:700;
+  color:var(--ink);
+}
+
+/* 리스트 (표 느낌) */
+.tb3-list{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+}
+.tb3-row{
+  display:grid;
+  grid-template-columns: 35% 1fr;
+  gap:24px;
+  align-items:flex-start;
+}
+.tb3-col-place{
+  font-size:0.8vw;
+  font-weight:700;
+  color:#6b867b;
+}
+.tb3-desc-line{
+  font-size:0.8vw;
+  font-weight:700;
+  color:var(--ink);
+  line-height:1.4;
+}
+.tb3-desc-line.sub{
+  font-size:0.7vw;
+  font-weight:700;
+  color:#6b867b;
+}
+
+/* 넓은 화면에서도 간격 유지 */
+@media (max-width: 1200px){
+  .tb3-row{ grid-template-columns: 200px 1fr; }
+}
+@media (max-width: 900px){
+  .tb3-row{ grid-template-columns: 1fr; }
+  .tb3-col-place{ margin-bottom:4px; }
+}
+
+/* 
+@media (max-width: 1200px) {
+  .tb3-row {
+    grid-template-columns: 25% 1fr;
+  }
+  .tb3-title {
+    font-size: 1.9vw;
+  }
+  .tb3-col-place,
+  .tb3-desc-line {
+    font-size: 1.4vw;
+  }
+  .tb3-desc-line.sub {
+    font-size: 1.2vw;
+  }
+}
+
+@media (max-width: 900px) {
+  .tb3-row {
+    grid-template-columns: 1fr;
+  }
+  .tb3-col-place {
+    margin-bottom: 0.5%;
+  }
+  .tb3-title {
+    font-size: 2vw;
+  }
+  .tb3-desc-line {
+    font-size: 1.6vw;
+  }
+  .tb3-desc-line.sub {
+    font-size: 1.3vw;
+  }
+} */

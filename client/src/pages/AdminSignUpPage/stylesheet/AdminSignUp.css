@@ -1,0 +1,78 @@
+/* 회원가입 페이지 컨테이너 */
+.signup-page-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 카드(회원가입 박스) 스타일 */
+.signup-card {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 500px;
+}
+
+/* 회원가입 제목 */
+.signup-heading {
+  text-align: center;
+  margin-top: 30px;
+}
+
+/* 회원가입 폼 스타일 */
+.signup-form {
+  width: 100%;
+}
+
+/* 입력 필드 그룹 */
+.signup-input-group {
+  width: 100%;
+  margin-top: 1rem;
+  border-radius: 0.5rem;
+  flex-direction: column;
+  display: flex;
+  align-items: center;
+}
+
+/* 회원가입 입력 필드 */
+.signup-input {
+  width: 80%;
+  height: 45px;
+  border: 2px solid #54856c;
+  border-radius: 0.5rem;
+  font-size: 1.125rem;
+  padding-left: 1.5rem;
+  background-color: white;
+  outline: none;
+}
+
+/* 오류 텍스트 */
+.signup-error-text {
+  margin-top: 0.25rem;
+  color: #ef4444;
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+/* 제출 버튼 스타일 */
+.signup-submit-button {
+  width: 80%;
+  height: 50px;
+  margin-top: 2rem;
+  border: none;
+  font-size: 0.875rem;
+  font-weight: 700;
+  background-color: #54856c;
+  border-radius: 0.5rem;
+  color: white;
+  cursor: pointer;
+}
+
+.signup-submit-button:hover {
+  background-color: #407d56;
+}

@@ -1,0 +1,130 @@
+.region-title p {
+  margin: 0; /* 기본 margin 제거 */
+}
+
+.HomePage {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  overflow-y: hidden; /* 전체 페이지 스크롤은 막기 */
+}
+
+/* .leftBox {
+  width: 15%;
+  background-color: #f2f5f4;
+  display: flex;
+  flex-direction: column;
+} */
+.leftBox {
+  width: 15%;
+  background-color: #f2f5f4;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 2% 1%;
+  box-sizing: border-box;
+}
+
+.nav-link {
+  width: 80%;
+  display: block;
+  text-decoration: none;
+  color: #54856c;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  font-weight: 500;
+  font-size: 18px;
+  border-radius: 8px;
+  /* transition: background-color .15s ease, color .15s ease, transform .05s ease; */
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.nav-link:hover {
+  background-color: #e6efeb;  /* 호버 배경 */
+  color: #2f5e49;              /* 호버 글자색 */
+  transform: translateY(-1px);
+}
+
+.nav-link.active {
+  color: #2f5e49;              /* 활성 글자색 */
+  font-weight: 900;
+}
+
+/* .middleBox {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  height: 100%; */
+.middleBox {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.middle-scroll {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+.chartSection {
+  display: flex;
+  margin-bottom: 10%;
+}
+
+.rightBox {
+  width: 25%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  margin-right: 30px;
+  border-left: 1px solid #ccc;
+  padding-left: 20px;
+}
+
+.right-scroll {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.map {
+  position: relative;
+  display: flex;
+  width: 100%;
+  /* height: 370px; */
+  height: 50%;
+  background-color: white;
+}
+
+.map-data {
+  background-color: white;
+  width: 50%;
+  margin-left: 5%;
+}
+
+.detail-map-data {
+  display: flex;
+  width: 100%;
+  height: auto;
+  height: 100%;
+  justify-content: center;
+  padding-left: 18%;
+}
+
+.region-title {
+  padding: 10px 10px; /* 내부 여백 추가 */
+  font-size: 25px;
+  font-weight: 600;
+  color: rgb(86, 134, 109);
+  background-color: rgba(215, 225, 221, 1);
+  border-radius: 15px;
+  margin: 2% 0 2% 50px;
+  white-space: nowrap; /* 줄바꿈 방지 */
+  width: 14%;
+  text-align: center;
+}

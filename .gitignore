@@ -1,0 +1,13 @@
+# macOS 시스템 파일 무시
+.DS_Store
+
+# Python 관련 무시 (Server)
+server/venv/
+server/__pycache__/
+server/*.log
+*.pyc
+
+# Node.js 관련 무시 (Client)
+client/node_modules/
+client/package-lock.json
+client/dist/

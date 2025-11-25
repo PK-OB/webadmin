@@ -1,0 +1,101 @@
+.korea-map {
+  position: relative;
+  left: 30%;
+  /* padding-bottom: 20%; */
+  width: 100%;
+  /* height: 100%; */
+}
+
+path {
+  stroke: #54856c; /* This adds a green outline to all paths */
+  stroke-width: 1px; /* Sets the width of the outline */
+}
+
+path:hover {
+  fill: white;
+}
+
+.busan {
+  fill: #f4eedd;
+  stroke: #54856c;
+}
+
+.daegu {
+  fill: #f4eedd;
+  stroke: #54856c;
+}
+
+.daejeon {
+  fill: #f4eedd;
+  stroke: #54856c;
+}
+
+.gangwon {
+  fill: #f4eedd;
+  stroke: #54856c;
+}
+
+.gwangju {
+  fill: #f4eedd;
+  stroke: #54856c;
+}
+
+.gyeoonggi {
+  fill: #f4eedd;
+  stroke: #54856c;
+}
+
+.incheon {
+  fill: #f4eedd;
+  stroke: #54856c;
+}
+
+.jeju {
+  fill: #f4eedd;
+  stroke: #54856c;
+}
+
+.north-chung-cheong {
+  fill: #f4eedd;
+  stroke: #54856c;
+}
+
+.north-jeolla {
+  fill: #f4eedd;
+  stroke: #54856c;
+}
+
+.sejong {
+  fill: #f4eedd;
+  stroke: #54856c;
+}
+
+.south-chung-cheong {
+  fill: #f4eedd;
+  stroke: #54856c;
+}
+
+.seoul {
+  fill: #f4eedd;
+  stroke: #54856c;
+}
+
+.south-gyeong-sang {
+  fill: #f4eedd;
+  stroke: #54856c;
+}
+
+.south-jeolla {
+  fill: #f4eedd;
+  stroke: #54856c;
+}
+
+.ulsan {
+  fill: #f4eedd;
+  stroke: #54856c;
+}
+
+.north-gyeong-sang {
+  fill: #f4eedd;
+  stroke: #54856c;
+}
